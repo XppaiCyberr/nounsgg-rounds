@@ -133,60 +133,60 @@ Btw, remember that tweet about Toph's crushed balls? Yeah I'm the author behind 
 
 Shnorhakal em!
 
+---
 
-8. Faust x Nouns for Genesis X | 1 Votes
+### 8. Faust x Nouns for Genesis X | 1 Votes
 
 To Nouns & the voting public,
 
 My name is Jacob Fischer and I am a Jigglypuff main from Toronto, Canada. In 2023, I took a risk and decided to dedicate the Spring and Fall to Melee and I was ranked #38 in the world for my efforts. I want your help to keep that momentum going in 2024.
 
-https://ipfs.nouns.gg/ipfs/QmbaovJkWuQRX944fKNsUBmk2dpnRSqyLkKuYdBZTJTLKE
+![Faust](https://ipfs.nouns.gg/ipfs/QmbaovJkWuQRX944fKNsUBmk2dpnRSqyLkKuYdBZTJTLKE)
 
 I would love to represent the team and the voters here at Genesis. You can follow my socials on twitch and twitter @FaustSSBM. Thank you for your consideration.
 
 -Jacob
 
-9. Smash's New Rising Star in videography, me Professor Kay | 1 Votes
+---
 
-Hello my name is Kay Wajsfelner or Professor Kay as the scene is more well to know me. I am an Esports videographer who has been apart of the community since I was in high school. Over the past year, I have honed my craft filming my senior thesis documentary about the Smash Ultimate player ApolloKage and now that that documentary has wrapped filming I am embarking on my post grad journey of becoming an esports videographer. My first major of the year was LMBM in January and the highlight video I made for that event pulled some serous attention. Look all those blue checkmarks. So please Noun Esports consider me to be one of your representatives at Genesis 10. I will be your exclusive videographer for the event and even make content about the players competing. Thank you for your consideration.
+### 9. Smash's New Rising Star in videography, me Professor Kay | 1 Votes
 
-Pitch Video: https://youtu.be/utN6Hg99jAI
+Hello my name is Kay Wajsfelner or Professor Kay as the scene is more well to know me. I am an Esports videographer who has been apart of the community since I was in high school. Over the past year, I have honed my craft filming my senior thesis documentary about the Smash Ultimate player ApolloKage and now that that documentary has wrapped filming I am embarking on my post grad journey of becoming an esports videographer. My first major of the year was LMBM in January and the highlight video I made for that event pulled some serous attention. Look all those blue checkmarks. So please Nouns Esports consider me to be one of your representatives at Genesis 10. I will be your exclusive videographer for the event and even make content about the players competing. Thank you for your consideration.
 
-2024 Videography Reel: https://youtu.be/7ZFgZGOiaLk 
-
-LMBM Highlight video: https://x.com/Professor_Kay_/status/1745114975859826974?s=20
-
-ApolloKage Doc: https://youtu.be/2_fQjVBo8QA?si=FG4_QWHp7XfivEHY
+- **Pitch Video**: [YouTube](https://youtu.be/utN6Hg99jAI)
+- **2024 Videography Reel**: [YouTube](https://youtu.be/7ZFgZGOiaLk)
+- **LMBM Highlight Video**: [X/Twitter](https://x.com/Professor_Kay_/status/1745114975859826974?s=20)
+- **ApolloKage Doc**: [YouTube](https://youtu.be/2_fQjVBo8QA?si=FG4_QWHp7XfivEHY)
 
 Picture of me being goofy on stage (Have since upgraded my camera to a Sony FX30):
 
-https://ipfs.nouns.gg/ipfs/Qmeiboh5wJD1UEjoD8uMQqdpgyJ2hkvK4MpWsdUE9x8gLb
+![Professor Kay](https://ipfs.nouns.gg/ipfs/Qmeiboh5wJD1UEjoD8uMQqdpgyJ2hkvK4MpWsdUE9x8gLb)
 
-10. chase for genesis | 0 Votes
+---
 
-Hi my name is chase I’m an ultimate player from SoCal. I started competing offline in early 2022 and quickly took over the SoCal power ranking and now the global Lumirank. I would love a chance to compete under Noun esports I am one of the most ambitious players in the scene right now and I would absolutely take full advantage of such a great opportunity. I am one of the most active ultimate players and streamers having some of the highest attendance of any ultimate player at Lumirank events, locals, and even wifi brackets. I also am one of the most consistent streamers in ultimate building up a pretty decent following and amazing community. If I could go to a major without having to worry about the stress of not having a sponsor all of my time would go into preparing for my bracket and practicing. I believe i am the perfect candidate for a trial sponsorship like this and I would love a chance to prove it.
+### 10. chase for genesis | 0 Votes
 
-https://ipfs.nouns.gg/ipfs/Qmcw3z5Ld3K2WFSvjAGsHSritQFDx2tf4QS58sRs6Fjp4i
+Hi my name is chase I’m an ultimate player from SoCal. I started competing offline in early 2022 and quickly took over the SoCal power ranking and now the global Lumirank. I would love a chance to compete under Nouns Esports I am one of the most ambitious players in the scene right now and I would absolutely take full advantage of such a great opportunity. I am one of the most active ultimate players and streamers having some of the highest attendance of any ultimate player at Lumirank events, locals, and even wifi brackets. I also am one of the most consistent streamers in ultimate building up a pretty decent following and amazing community. If I could go to a major without having to worry about the stress of not having a sponsor all of my time would go into preparing for my bracket and practicing. I believe i am the perfect candidate for a trial sponsorship like this and I would love a chance to prove it.
 
-https://ipfs.nouns.gg/ipfs/Qmcw3z5Ld3K2WFSvjAGsHSritQFDx2tf4QS58sRs6Fjp4i
+![chase](https://ipfs.nouns.gg/ipfs/Qmcw3z5Ld3K2WFSvjAGsHSritQFDx2tf4QS58sRs6Fjp4i)
 
-11. iLOVEBROOKLYN99 -> GENESIS X | 0 Votes
+---
+
+### 11. iLOVEBROOKLYN99 -> GENESIS X | 0 Votes
 
 My name is Tristan, and I’m exclusive to the NYC and Long Island melee scenes but I’m lookin to make big waves at Genesis with Nouns Esports! This would not only be my first super major, but my first out of state tournament ever, so it would be incredible to rep Nightclub alongside the king of NY himself. This tournament series has been my absolute favorite to spectate every year, and I really hope to be competing there soon. Thanks for reading and vote for me!! 
 
-My best win:
-
-https://youtu.be/laC01JeYvtE?si=FNRQBCM0MxhPGld5&t=770s
+**My best win**: [Video](https://youtu.be/laC01JeYvtE?si=FNRQBCM0MxhPGld5&t=770s)
 
 Catch me on twitter and twitch at: 
+- **Twitter**: [ilovemelee99](https://twitter.com/ilovemelee99)
+- **Twitch**: [ilovebrooklyn99](https://twitch.tv/ilovebrooklyn99)
 
-https://twitter.com/ilovemelee99
+![iLOVEBROOKLYN99](https://ipfs.nouns.gg/ipfs/QmZDe2GJFryq9WhYFP1nihqgGhaH7JzhaNwKmJSYVNJTLe)
 
-https://twitch.tv/ilovebrooklyn99
+---
 
-https://ipfs.nouns.gg/ipfs/QmZDe2GJFryq9WhYFP1nihqgGhaH7JzhaNwKmJSYVNJTLe
-
-12. mvlvchi @ Genesis X WOULD BE ???? | 0 Votes
+### 12. mvlvchi @ Genesis X WOULD BE ???? | 0 Votes
 
 Genesis is my favorite tournament series of all time, however; it's also the one that is most difficult for me to afford.
 
@@ -196,74 +196,88 @@ Since then I have improved tremendously and would love to take this opportunity 
 
 Thank you for reading this, and if you vote for me, I promise your support will not be wasted??
 
-https://ipfs.nouns.gg/ipfs/QmPdiLU3E63ypuKuavkbkcVtQ3YY3aBctVy2fXFSu1Zs8L
+![mvlvchi](https://ipfs.nouns.gg/ipfs/QmPdiLU3E63ypuKuavkbkcVtQ3YY3aBctVy2fXFSu1Zs8L)
 
-13. Send NYC falco main Ant on first ever trip to the west coast | 0 Votes
+---
+
+### 13. Send NYC falco main Ant on first ever trip to the west coast | 0 Votes
 
 If offered the opportunity to attend Genesis X, I would make frequent posts promoting the brand while taking the opportunity to play as much melee as physically possible. 
 
-twitter- antssbm
-https://ipfs.nouns.gg/ipfs/QmS6fwWLSBS3pmaEv6iAychxhSUtprN4nVu1dpwfkFaEWa
+- **Twitter**: [antssbm](https://twitter.com/antssbm)
 
-14. Vityee | 0 Votes
+![Ant](https://ipfs.nouns.gg/ipfs/QmS6fwWLSBS3pmaEv6iAychxhSUtprN4nVu1dpwfkFaEWa)
+
+---
+
+### 14. Vityee | 0 Votes
 
 Hi there, i'm Vityee a french peach player from Lyon, France.
 
-Why would I attend Genesis X ?
+#### Why would I attend Genesis X?
 
- 
-
-I discovered Melee and smash bros at the same time, a little by chance on YouTube with documentaries relating the history of the 5 gods of Melee. What I liked most about these documentaries was not so much the competitive aspect as the community aspect, the crowds, the atmosphere, the encounters, the rivalries ect.. !
+I discovered Melee and smash bros at the same time, a little by chance on YouTube with documentaries relating the history of the 5 gods of Melee. What I liked most about these documentaries was not so much the competitive aspect as the community aspect, the crowds, the atmosphere, the encounters, the rivalries etc.!
 
 This discovery led me to give the game a try, first of all online, before discovering my local scene and becoming an active member. Today, I'm happy to be able to count some of the best encounters I've made in my life among the community!
 
 Now I tend to get involved in organizing within my local scene and some aspects of the European scene with, for example, the organization of online singles and doubles tournaments or more recently as a TO of Arcamelee 4.
 
-The question now is how I could represent Nouns Esports at this tournament,
+#### The question now is how I could represent Nouns Esports at this tournament
 
 I wouldn't presume to say that I could represent it at the highest level of the competition, but I could make myself available on site and help the tournament run smoothly by offering myself as a TO and represent Nouns Esports as an important player on the Melee scene that supports numerous events.
 
-I've already had the opportunity to travel outside France for the Fête 3 , which was an incredible experience, and I'd love to have the chance to travel outside Europe to experience the atmosphere that originally made me discover and love this community.|
+I've already had the opportunity to travel outside France for the Fête 3, which was an incredible experience, and I'd love to have the chance to travel outside Europe to experience the atmosphere that originally made me discover and love this community.
 
-Thanks you all for reading !
+Thanks you all for reading!
 
 Take care,
 
 Jordane "Vityee" Chevillot
 
-https://ipfs.nouns.gg/ipfs/QmesDh3tK1PqQDFKE9WvCszp5JSMfSfuzhfcCZYsoLAoGc
+![Vityee](https://ipfs.nouns.gg/ipfs/QmesDh3tK1PqQDFKE9WvCszp5JSMfSfuzhfcCZYsoLAoGc)
 
-15. THE SCHMIXTAPE | 0 Votes
+---
+
+### 15. THE SCHMIXTAPE | 0 Votes
 
 I'm THE SCHMIXTAPE and I am ultimate player from Sweden.
 
 I've been competing since 2016 and have been improving a lot every year. Currently I'm ranked #1 in Sweden and have been ranked #1 in Stockholm since 2021. Despite only having a few opportunities to travel outside of my country I have still managed to get some great wins last year like Nitox, Big Chungus, NaetorU, MazeBeans and more! On top of that I've also already managed to get 5th at a superregional this year at Smashborg Winter Seasonal. In bracket I rarely get upset and consistently give top players a run for their money.
 
-I also have a decently sized twitter where a lot of big european names follow me so I'd be sure to keep them all updated about my  performance as I compete at the event.
+I also have a decently sized twitter where a lot of big european names follow me so I'd be sure to keep them all updated about my performance as I compete at the event.
 
-If you want to see an unkown talent get some big upsets then I'm definitely the guy for you!
+If you want to see an unknown talent get some big upsets then I'm definitely the guy for you!
 
-Twitter: https://twitter.com/SCHMIXTAPE
+- **Twitter**: [SCHMIXTAPE](https://twitter.com/SCHMIXTAPE)
 
-https://ipfs.nouns.gg/ipfs/QmXsA19eNEbFHqkLumvEtfVwVJNXvA6AnmwX2PEuPwtaXi
+![THE SCHMIXTAPE](https://ipfs.nouns.gg/ipfs/QmXsA19eNEbFHqkLumvEtfVwVJNXvA6AnmwX2PEuPwtaXi)
 
-16. Max "maxi" Inzunza | 0 Votes
+---
 
-Hi, I'm Maxi a 20 year old up and coming SoCal fox who was previously ranked #3 in San Diego with offline wins over kurv, khalid, nut, Android 0, casper, bimbo, and more. I also have online wins over bbb, mekk, and bbatts. I frequent SoCal locals and have a very strong passion for melee and competition.   This opportunity would be very special to me because I've never competed in a Genesis before and would love to showcase my abilities in melee and as a personality. I've traveled and done well at a few out of region events like Double Down 2022 and Smash Factor X, but I don't get to travel often due to my financial situation and being a university student. If I could have the chance to compete for Nouns, it would genuinely change my life and I won't disappoint. Thank u 4 reading 
+### 16. Max "maxi" Inzunza | 0 Votes
 
-https://ipfs.nouns.gg/ipfs/QmfMUgL7DeAhsWkYkiYqxVufTMvLDWf18LWTACUYmAq7Ws
+Hi, I'm Maxi a 20 year old up and coming SoCal fox who was previously ranked #3 in San Diego with offline wins over kurv, khalid, nut, Android 0, casper, bimbo, and more. I also have online wins over bbb, mekk, and bbatts. I frequent SoCal locals and have a very strong passion for melee and competition. This opportunity would be very special to me because I've never competed in a Genesis before and would love to showcase my abilities in melee and as a personality. I've traveled and done well at a few out of region events like Double Down 2022 and Smash Factor X, but I don't get to travel often due to my financial situation and being a university student. If I could have the chance to compete for Nouns, it would genuinely change my life and I won't disappoint. Thank u 4 reading 
 
-17. TOP 100 & BLACK & NOT CISHET?!?! Affirmiate action wya? | 0 Votes
+![maxi](https://ipfs.nouns.gg/ipfs/QmfMUgL7DeAhsWkYkiYqxVufTMvLDWf18LWTACUYmAq7Ws)
 
-It would be an absolute honor to get to work with nouns esports even if it is just for one tournament ??.
+---
+
+### 17. TOP 100 & BLACK & NOT CISHET?!?! Affirmiate action wya? | 0 Votes
+
+It would be an absolute honor to get to work with Nouns Esports even if it is just for one tournament ??.
 
 Genesis is one of my favorite tournament series of all time and I would love an opportunity to be able to go to this once more to show everybody why I deserve the spot. God Bless????
 
-18. Let salami cook | 0 Votes
+---
 
-i have been grinding my ass off and i know i deserve this sponsorship. i will make this organization very proud. i guarantee that i will do my very best and run with this opportunity. i have been hit with some sudden moving cost to get away from my unhealthy home life and i would like to make genesis a less stressful trip by making up some of that cost.
-https://ipfs.nouns.gg/ipfs/QmWVxGZTRz9ZBnFCh7es1LM4xoWDKah5wmLhFzJSTmfnMW
+### 18. Let salami cook | 0 Votes
 
-19. Darmani | 0 Votes
+I have been grinding my ass off and i know i deserve this sponsorship. I will make this organization very proud. I guarantee that i will do my very best and run with this opportunity. I have been hit with some sudden moving cost to get away from my unhealthy home life and i would like to make genesis a less stressful trip by making up some of that cost.
+
+![salami](https://ipfs.nouns.gg/ipfs/QmWVxGZTRz9ZBnFCh7es1LM4xoWDKah5wmLhFzJSTmfnMW)
+
+---
+
+### 19. Darmani | 0 Votes
 
 I’m an up and coming red fox from Mexico City with something to prove for my country, and on a path to become the best version of myself that I can be. I’d love to attend and maybe be able to demonstrate what my region’s made of!
